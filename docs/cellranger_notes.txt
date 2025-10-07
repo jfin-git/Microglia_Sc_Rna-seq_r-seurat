@@ -1,0 +1,7 @@
+Step 1: Demux, Cell Ranger 1.2, 10x Genomics
+Step 2: Alignment/Counts, Cell Ranger 1.2, 10x Genomics, Genome build GRCm38 (mm10)
+Step 3: Clustering, ICACluster, Saunders et. al Cell 2018
+Genome_build: mm10
+Supplementary_files_format_and_content: Digital gene expression matrix
+Samples 1-16 (All biological replicates): Read 1: 98 bp, Read 2: 14 bp (Barcode), Read 3: 10 bp (UMI)
+Samples 17-47 (All biological replicates): Read 1: 26 bp (Barcode:16 bp UMI: 10 bp) Read 2: 98 bp

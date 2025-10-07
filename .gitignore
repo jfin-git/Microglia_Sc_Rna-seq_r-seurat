@@ -1,0 +1,37 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rprofile
+*.Rproj
+
+# renv local library
+renv/library/
+renv/staging/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data (keep only compressed raw inputs)
+data/interim/
+data/processed/
+data/external/
+data/raw/*
+!data/raw/GSE121654_RAW/
+!data/raw/GSE121654_series_matrix.txt.gz
+!data/raw/GSE121654_family.soft.gz
+
+# Keep placeholder files
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Figures (track PNGs; ignore very heavy vectors if you add them)
+figs/*.svg
+figs/*.pdf
+
+# Docs (track PDFs; OK to keep)
+# docs/*.pdf
